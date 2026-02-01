@@ -1,0 +1,66 @@
+.multiple-choice {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  max-width: 400px;
+}
+
+.choice-button {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 14px 20px;
+  background: var(--white);
+  border: 3px solid #E8E0D5;
+  border-radius: 15px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text);
+  text-align: left;
+  transition: all 0.2s ease;
+}
+
+.choice-button:hover:not(:disabled) {
+  border-color: var(--primary);
+  background: #FFF5EB;
+}
+
+.choice-button.correct {
+  background: var(--correct);
+  border-color: var(--correct);
+  color: var(--white);
+}
+
+.choice-button.incorrect {
+  background: var(--incorrect);
+  border-color: var(--incorrect);
+  color: var(--white);
+}
+
+.choice-button.disabled {
+  opacity: 0.5;
+}
+
+.choice-letter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  background: var(--secondary);
+  border-radius: 50%;
+  font-weight: 700;
+  color: var(--text);
+  flex-shrink: 0;
+}
+
+.choice-button.correct .choice-letter,
+.choice-button.incorrect .choice-letter {
+  background: rgba(255, 255, 255, 0.3);
+  color: var(--white);
+}
+
+.choice-text {
+  flex: 1;
+}

@@ -1,0 +1,43 @@
+.speech-bubble {
+  position: relative;
+  background: var(--white);
+  border-radius: 20px;
+  padding: 20px 28px;
+  max-width: 400px;
+  min-width: 280px;
+  box-shadow: 0 4px 15px rgba(65, 67, 106, 0.1);
+  border: 3px solid #E8E0D5;
+}
+
+.speech-bubble-content {
+  font-size: 1.2rem;
+  font-weight: 600;
+  line-height: 1.5;
+  text-align: center;
+  color: var(--text);
+}
+
+.speech-bubble-tail {
+  position: absolute;
+  bottom: -20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 0;
+  border-left: 15px solid transparent;
+  border-right: 15px solid transparent;
+  border-top: 20px solid var(--white);
+}
+
+.speech-bubble-tail::before {
+  content: '';
+  position: absolute;
+  bottom: 3px;
+  left: -18px;
+  width: 0;
+  height: 0;
+  border-left: 18px solid transparent;
+  border-right: 18px solid transparent;
+  border-top: 23px solid #E8E0D5;
+  z-index: -1;
+}
